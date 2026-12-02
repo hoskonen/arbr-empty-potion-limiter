@@ -1,0 +1,15 @@
+# Compiled scripts (built from Scripts/Source)
+Scripts/*.pex
+
+# Build output
+Build/
+*.bsa
+*.zip
+
+# Mod Organizer
+meta.ini
+
+# Editor and build tooling
+.vscode/
+*.code-workspace
+skyrimse.ppj
